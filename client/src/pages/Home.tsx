@@ -31,17 +31,17 @@ export default function Home() {
     {
       icon: "https://d2xsxph8kpxj0f.cloudfront.net/310519663287387635/SbY5rNDuPX84vYWUsR5mcy/services-icon-1-L4Ry7WMk2NbpjjehtsSjcz.webp",
       title: "Formatação de Computadores",
-      description: "Serviço completo de formatação e instalação de sistemas operacionais com suporte técnico especializado."
+      description: "Garanta a continuidade dos seus negócios com nossos serviços de manutenção de computadores e notebooks. Atendimento técnico especializado para empresas, com opções de contrato de suporte, backup de dados e configuração de rede. Aumente a vida útil dos seus equipamentos com serviços de alto padrão."
     },
     {
       icon: "https://d2xsxph8kpxj0f.cloudfront.net/310519663287387635/SbY5rNDuPX84vYWUsR5mcy/services-icon-2-Z92EESspuztnF4BtaSiGrm.webp",
       title: "Manutenção de Equipamentos",
-      description: "Manutenção preventiva e corretiva de computadores, notebooks, monitores e nobreaks com garantia."
+      description: "Manutenção corretiva e preventiva para servidores, computadores e redes de empresas. Garantimos a continuidade do seu negócio com laboratório especializado e suporte técnico ágil. Serviços de TI que aumentam a performance e a segurança do seu ambiente de trabalho."
     },
     {
       icon: "https://d2xsxph8kpxj0f.cloudfront.net/310519663287387635/SbY5rNDuPX84vYWUsR5mcy/services-icon-3-2PfTnJeYY3iXziKV5ktLMQ.webp",
       title: "Instalação de CFTV",
-      description: "Sistemas de vigilância e monitoramento com câmeras de alta definição e armazenamento em nuvem."
+      description: "Oferecemos soluções completas de monitoramento com câmeras de alta definição (HD/Full HD), tecnologia infravermelha para visão noturna e sistemas IP inteligentes. Proteja seu patrimônio residencial ou comercial com equipamentos de ponta, garantia de qualidade e suporte técnico especializado. Monitoramento em tempo real na palma da sua mão.."
     }
   ];
 
@@ -91,7 +91,7 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
       {/* Navigation */}
-      <nav className="sticky top-0 z-50 bg-white border-b border-gray-200">
+      {/*<nav className="sticky top-0 z-50 bg-white border-b border-gray-200">
         <div className="container mx-auto px-4 py-4 flex justify-between items-center">
           <div className="flex items-center gap-2">
             <div className="w-10 h-10 bg-gradient-to-br from-[#0F3A7D] to-[#FF8C42] rounded-lg flex items-center justify-center">
@@ -105,7 +105,7 @@ export default function Home() {
             <a href="#contact" className="text-gray-700 hover:text-[#FF8C42] transition">Contato</a>
           </div>
         </div>
-      </nav>
+      </nav>*/}
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#0F3A7D] to-[#1a4d9e] text-white py-20 md:py-32">
@@ -205,7 +205,7 @@ export default function Home() {
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-2 h-2 bg-[#FF8C42] rounded-full"></div>
-                  <span className="text-gray-700">Suporte 24/7 para seus sistemas</span>
+                  <span className="text-gray-700">Suporte  para seus sistemas</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-2 h-2 bg-[#FF8C42] rounded-full"></div>
@@ -312,10 +312,11 @@ export default function Home() {
           <div className="grid md:grid-cols-4 gap-8 mb-8">
             <div>
               <div className="flex items-center gap-2 mb-4">
+              {/*<div className="flex items-center gap-2 mb-4">
                 <div className="w-8 h-8 bg-[#FF8C42] rounded-lg flex items-center justify-center">
                   <span className="text-white font-bold text-sm">ST</span>
-                </div>
-                <span className="font-bold text-lg">Softtech</span>
+                </div>*/}
+                <span className="font-bold text-lg">Softtech informática</span>
               </div>
               <p className="text-gray-300 text-sm">
                 Soluções inovadoras em tecnologia da informação.
@@ -336,7 +337,7 @@ export default function Home() {
               <ul className="space-y-2 text-sm text-gray-300">
                 <li><a href="#about" className="hover:text-[#FF8C42] transition">Sobre Nós</a></li>
                 <li><a href="#contact" className="hover:text-[#FF8C42] transition">Contato</a></li>
-                <li><a href="#" className="hover:text-[#FF8C42] transition">Blog</a></li>
+                {/* <li><a href="#" className="hover:text-[#FF8C42] transition">Blog</a></li> */}
               </ul>
             </div>
 
@@ -354,9 +355,9 @@ export default function Home() {
             <div className="flex flex-col md:flex-row justify-between items-center text-sm text-gray-300">
               <p>&copy; 2026 Softtech. Todos os direitos reservados.</p>
               <div className="flex gap-6 mt-4 md:mt-0">
-                <a href="#" className="hover:text-[#FF8C42] transition">LinkedIn</a>
-                <a href="#" className="hover:text-[#FF8C42] transition">Twitter</a>
-                <a href="#" className="hover:text-[#FF8C42] transition">Facebook</a>
+                {/* <a href="#" className="hover:text-[#FF8C42] transition">LinkedIn</a> */}
+                {/* <a href="#" className="hover:text-[#FF8C42] transition">Twitter</a> */}
+                {/* <a href="#" className="hover:text-[#FF8C42] transition">Facebook</a> */}
               </div>
             </div>
           </div>
